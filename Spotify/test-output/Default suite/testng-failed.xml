@@ -5,8 +5,8 @@
     <classes>
       <class name="com.spotify.testscripts.PlayListModule">
         <methods>
-          <include name="acreatePlaylist"/>
           <include name="tearDown"/>
+          <include name="acreatePlaylist"/>
           <include name="openBrowser"/>
         </methods>
       </class> <!-- com.spotify.testscripts.PlayListModule -->

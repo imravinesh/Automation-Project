@@ -50,7 +50,7 @@
               <ul>
                 <li>
                   <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
-                    <span>C:\Users\PYSPIDERS-203\AppData\Local\Temp\testng-eclipse-1143609475\testng-customsuite.xml</span>
+                    <span>C:\Users\PYSPIDERS-203\AppData\Local\Temp\testng-eclipse--1576624719\testng-customsuite.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -129,31 +129,31 @@
                   <a name="acreatePlaylist">
                   </a> <!-- acreatePlaylist -->
                   <span class="method-name">acreatePlaylist</span>
-                  <div class="stack-trace">org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
-from disconnected: unable to send message to renderer
-  (Session info: chrome=159.0.8154.58)
-Build info: version: &apos;4.54.0&apos;, revision: &apos;f37502c&apos;
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//span[text()=&apos;Log in&apos;]&quot;}
+  (Session info: chrome=159.0.8154.60)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;
 System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.12.1&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [a80cf4c429ac4c600f70a7af7b25ef4a, findElement {using=xpath, value=//a[contains(text(),&apos;password&apos;)]}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.58, chrome: {chromedriverVersion: 159.0.8154.59 (feb46ee808ab..., userDataDir: C:/Selenium/SpotifyProfile}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51640}, goog:processID: 8572, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51640/devtoo..., se:cdpVersion: 159.0.8154.58, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: a80cf4c429ac4c600f70a7af7b25ef4a
+Command: [7c1e9672fca6ba1a43a4ee0d0913498b, findElement {value=//span[text()=&apos;Log in&apos;], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.60, chrome: {chromedriverVersion: 159.0.8154.107 (2a7b1f031fc..., userDataDir: C:/Selenium/SpotifyProfile}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51582}, goog:processID: 9684, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51582/devtoo..., se:cdpVersion: 159.0.8154.60, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7c1e9672fca6ba1a43a4ee0d0913498b
 	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
 	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:705)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:743)
 	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
 	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:458)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:452)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:496)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:490)
 	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
 	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
 	at jdk.proxy2/jdk.proxy2.$Proxy14.click(Unknown Source)
-	at com.spotify.pages.OTPpage.continueWithPassword(OTPpage.java:16)
-	at com.spotify.generic.BaseClass.openBrowser(BaseClass.java:57)
+	at com.spotify.pages.WelcomePage.setLoginLink(WelcomePage.java:16)
+	at com.spotify.generic.BaseClass.openBrowser(BaseClass.java:54)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -185,7 +185,7 @@ Session ID: a80cf4c429ac4c600f70a7af7b25ef4a
         </div> <!-- panel Default_suite -->
         <div panel-name="test-xml-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">C:\Users\PYSPIDERS-203\AppData\Local\Temp\testng-eclipse-1143609475\testng-customsuite.xml</span>
+            <span class="header-content">C:\Users\PYSPIDERS-203\AppData\Local\Temp\testng-eclipse--1576624719\testng-customsuite.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
@@ -194,7 +194,11 @@ Session ID: a80cf4c429ac4c600f70a7af7b25ef4a
 &lt;suite name=&quot;Default suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Default test&quot; verbose=&quot;2&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;com.spotify.testscripts.PlayListModule&quot;/&gt;
+      &lt;class name=&quot;com.spotify.testscripts.PlayListModule&quot;&gt;
+        &lt;methods&gt;
+          &lt;include name=&quot;acreatePlaylist&quot;/&gt;
+        &lt;/methods&gt;
+      &lt;/class&gt; &lt;!-- com.spotify.testscripts.PlayListModule --&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Default test --&gt;
 &lt;/suite&gt; &lt;!-- Default suite --&gt;
@@ -238,12 +242,12 @@ data.addRows(1);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'acreatePlaylist')
 data.setCell(0, 2, 'com.spotify.testscripts.PlayListModule')
-data.setCell(0, 3, 1);
+data.setCell(0, 3, 0);
 window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 1 ms</span>
+              <span class="suite-total-time">Total running time: 0 ms</span>
               <div id="times-div-Default_suite">
               </div> <!-- times-div-Default_suite -->
             </div> <!-- times-div -->
