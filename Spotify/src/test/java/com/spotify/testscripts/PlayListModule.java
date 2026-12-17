@@ -32,7 +32,7 @@ Thread.sleep(5000);
 	System.out.println(verifyMsg);
 	utils.verifyText(playlist.getAddedToPlaylist(),"Added to "+playlistName);
 	Assert.assertTrue(playlist.verifyMsgDisplayed());
-
+System.out.println("Song added");
 
 }
 }
